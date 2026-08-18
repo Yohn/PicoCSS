@@ -30,7 +30,7 @@
     }
   }
 
-  #{$parent-selector} dialog {
+  #{$parent-selector} dialog:modal {
     display: grid;
     z-index: 999;
     position: fixed;

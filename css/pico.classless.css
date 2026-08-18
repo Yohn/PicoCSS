@@ -203,18 +203,18 @@ input:not([type=submit],
   color-scheme: light;
   --pico-background-color: #fff;
   --pico-color: #373c44;
-  --pico-text-selection-color: rgba(167, 128, 212, 0.25);
+  --pico-text-selection-color: rgba(0, 166, 110, 0.25);
   --pico-muted-color: #646b79;
-  --pico-muted-border-color: rgb(231, 234, 239.5);
-  --pico-primary: #8352c5;
-  --pico-primary-background: #7540bf;
+  --pico-muted-border-color: rgb(90.5882352941%, 91.7647058824%, 93.9215686275%);
+  --pico-primary: #007a50;
+  --pico-primary-background: #007a50;
   --pico-primary-border: var(--pico-primary-background);
-  --pico-primary-underline: rgba(131, 82, 197, 0.5);
-  --pico-primary-hover: #6935b3;
-  --pico-primary-hover-background: #6935b3;
+  --pico-primary-underline: rgba(0, 122, 80, 0.5);
+  --pico-primary-hover: #005f3d;
+  --pico-primary-hover-background: #006d46;
   --pico-primary-hover-border: var(--pico-primary-hover-background);
   --pico-primary-hover-underline: var(--pico-primary-hover);
-  --pico-primary-focus: rgba(167, 128, 212, 0.5);
+  --pico-primary-focus: rgba(0, 166, 110, 0.5);
   --pico-primary-inverse: #fff;
   --pico-secondary: #5d6b89;
   --pico-secondary-background: #525f7a;
@@ -238,7 +238,7 @@ input:not([type=submit],
   --pico-contrast-inverse: #fff;
   --pico-box-shadow: 0.0145rem 0.029rem 0.174rem rgba(129, 145, 181, 0.01698), 0.0335rem 0.067rem 0.402rem rgba(129, 145, 181, 0.024), 0.0625rem 0.125rem 0.75rem rgba(129, 145, 181, 0.03), 0.1125rem 0.225rem 1.35rem rgba(129, 145, 181, 0.036), 0.2085rem 0.417rem 2.502rem rgba(129, 145, 181, 0.04302), 0.5rem 1rem 6rem rgba(129, 145, 181, 0.06), 0 0 0 0.0625rem rgba(129, 145, 181, 0.015);
   --pico-accent-bg-color: var(--pico-background-color);
-  --pico-accent-section-bg-color: rgb(251, 251.5, 252.25);
+  --pico-accent-section-bg-color: rgb(98.431372549%, 98.6274509804%, 98.9215686275%);
   --pico-accent-border-color: var(--pico-muted-border-color);
   --pico-accent-box-shadow: var(--pico-box-shadow);
   --pico-h1-color: #2d3138;
@@ -247,21 +247,21 @@ input:not([type=submit],
   --pico-h4-color: #4d535e;
   --pico-h5-color: #5c6370;
   --pico-h6-color: #646b79;
-  --pico-mark-background-color: rgb(252.5, 230.5, 191.5);
+  --pico-mark-background-color: rgb(99.0196078431%, 90.3921568627%, 75.0980392157%);
   --pico-mark-color: #0f1114;
-  --pico-ins-color: rgb(28.5, 105.5, 84);
-  --pico-del-color: rgb(136, 56.5, 53);
+  --pico-ins-color: rgb(11.1764705882%, 41.3725490196%, 32.9411764706%);
+  --pico-del-color: rgb(53.3333333333%, 22.1568627451%, 20.7843137255%);
   --pico-blockquote-border-color: var(--pico-muted-border-color);
   --pico-blockquote-footer-color: var(--pico-muted-color);
   --pico-button-box-shadow: 0 0 0 rgba(0, 0, 0, 0);
   --pico-button-hover-box-shadow: 0 0 0 rgba(0, 0, 0, 0);
   --pico-table-border-color: var(--pico-muted-border-color);
   --pico-table-row-stripped-background-color: rgba(111, 120, 135, 0.0375);
-  --pico-code-background-color: rgb(243, 244.5, 246.75);
+  --pico-code-background-color: rgb(95.2941176471%, 95.8823529412%, 96.7647058824%);
   --pico-code-color: #646b79;
   --pico-code-kbd-background-color: var(--pico-color);
   --pico-code-kbd-color: var(--pico-background-color);
-  --pico-form-element-background-color: rgb(251, 251.5, 252.25);
+  --pico-form-element-background-color: rgb(98.431372549%, 98.6274509804%, 98.9215686275%);
   --pico-form-element-selected-background-color: #dfe3eb;
   --pico-form-element-border-color: #cfd5e2;
   --pico-form-element-color: #23262c;
@@ -270,11 +270,11 @@ input:not([type=submit],
   --pico-form-element-active-border-color: var(--pico-primary-border);
   --pico-form-element-focus-color: var(--pico-primary-border);
   --pico-form-element-disabled-opacity: 0.5;
-  --pico-form-element-invalid-border-color: rgb(183.5, 105.5, 106.5);
-  --pico-form-element-invalid-active-border-color: rgb(200.25, 79.25, 72.25);
+  --pico-form-element-invalid-border-color: rgb(71.9607843137%, 41.3725490196%, 41.7647058824%);
+  --pico-form-element-invalid-active-border-color: rgb(78.5294117647%, 31.0784313725%, 28.3333333333%);
   --pico-form-element-invalid-focus-color: var(--pico-form-element-invalid-active-border-color);
-  --pico-form-element-valid-border-color: rgb(76, 154.5, 137.5);
-  --pico-form-element-valid-active-border-color: rgb(39, 152.75, 118.75);
+  --pico-form-element-valid-border-color: rgb(29.8039215686%, 60.5882352941%, 53.9215686275%);
+  --pico-form-element-valid-active-border-color: rgb(15.2941176471%, 59.9019607843%, 46.568627451%);
   --pico-form-element-valid-focus-color: var(--pico-form-element-valid-active-border-color);
   --pico-switch-background-color: #bfc7d9;
   --pico-switch-checked-background-color: var(--pico-primary-background);
@@ -292,19 +292,8 @@ input:not([type=submit],
   --pico-card-background-color: var(--pico-background-color);
   --pico-card-border-color: var(--pico-muted-border-color);
   --pico-card-box-shadow: var(--pico-box-shadow);
-  --pico-card-sectioning-background-color: rgb(251, 251.5, 252.25);
+  --pico-card-sectioning-background-color: rgb(98.431372549%, 98.6274509804%, 98.9215686275%);
   --pico-loading-spinner-opacity: 0.5;
-  --pico-modal-overlay-background-color: rgba(232, 234, 237, 0.75);
-  --pico-progress-background-color: #dfe3eb;
-  --pico-progress-color: var(--pico-primary-background);
-  --pico-tooltip-background-color: var(--pico-contrast-background);
-  --pico-tooltip-color: var(--pico-contrast-inverse);
-  --pico-icon-valid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(76, 154.5, 137.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
-  --pico-icon-invalid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(200.25, 79.25, 72.25)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='8' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'%3E%3C/line%3E%3C/svg%3E");
-  --pico-timeline-line-color: var(--pico-primary-background);
-  --pico-timeline-dot-background-color: var(--pico-primary-inverse);
-  --pico-timeline-dot-border-color: var(--pico-primary-background);
-  --pico-timeline-arrow-color: var(--pico-card-sectioning-background-color);
 }
 [data-theme=light] details summary[role=button]::after,
 :root:not([data-theme=dark]) details summary[role=button]::after,
@@ -315,6 +304,17 @@ input:not([type=submit],
 :root:not([data-theme=dark]) [aria-busy=true]:not(input, select, textarea, html, form):is(button, [type=submit], [type=button], [type=reset], [role=button])::before,
 :host(:not([data-theme=dark])) [aria-busy=true]:not(input, select, textarea, html, form):is(button, [type=submit], [type=button], [type=reset], [role=button])::before {
   filter: brightness(100) invert(0);
+}
+[data-theme=light],
+:root:not([data-theme=dark]),
+:host(:not([data-theme=dark])) {
+  --pico-modal-overlay-background-color: rgba(232, 234, 237, 0.75);
+  --pico-progress-background-color: #dfe3eb;
+  --pico-progress-color: var(--pico-primary-background);
+  --pico-tooltip-background-color: var(--pico-contrast-background);
+  --pico-tooltip-color: var(--pico-contrast-inverse);
+  --pico-icon-valid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(76, 154.5, 137.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+  --pico-icon-invalid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(200.25, 79.25, 72.25)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='8' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'%3E%3C/line%3E%3C/svg%3E");
 }
 [data-theme=light] input:is([type=submit],
 [type=button],
@@ -336,25 +336,33 @@ input:not([type=submit],
 [type=file]) {
   --pico-form-element-focus-color: var(--pico-primary-focus);
 }
+[data-theme=light],
+:root:not([data-theme=dark]),
+:host(:not([data-theme=dark])) {
+  --pico-timeline-line-color: var(--pico-primary-background);
+  --pico-timeline-dot-background-color: var(--pico-primary-inverse);
+  --pico-timeline-dot-border-color: var(--pico-primary-background);
+  --pico-timeline-arrow-color: var(--pico-card-sectioning-background-color);
+}
 
 @media only screen and (prefers-color-scheme: dark) {
   :root:not([data-theme]),
   :host(:not([data-theme])) {
     color-scheme: dark;
-    --pico-background-color: rgb(19, 22.5, 30.5);
+    --pico-background-color: rgb(7.4509803922%, 8.8235294118%, 11.9607843137%);
     --pico-color: #c2c7d0;
-    --pico-text-selection-color: rgba(178, 144, 217, 0.1875);
+    --pico-text-selection-color: rgba(0, 180, 120, 0.1875);
     --pico-muted-color: #7b8495;
     --pico-muted-border-color: #202632;
-    --pico-primary: #b290d9;
-    --pico-primary-background: #7540bf;
+    --pico-primary: #00b478;
+    --pico-primary-background: #007a50;
     --pico-primary-border: var(--pico-primary-background);
-    --pico-primary-underline: rgba(178, 144, 217, 0.5);
-    --pico-primary-hover: #c9afe4;
-    --pico-primary-hover-background: #8352c5;
+    --pico-primary-underline: rgba(0, 180, 120, 0.5);
+    --pico-primary-hover: #00cc88;
+    --pico-primary-hover-background: #00895a;
     --pico-primary-hover-border: var(--pico-primary-hover-background);
     --pico-primary-hover-underline: var(--pico-primary-hover);
-    --pico-primary-focus: rgba(178, 144, 217, 0.375);
+    --pico-primary-focus: rgba(0, 180, 120, 0.375);
     --pico-primary-inverse: #fff;
     --pico-secondary: #969eaf;
     --pico-secondary-background: #525f7a;
@@ -376,9 +384,9 @@ input:not([type=submit],
     --pico-contrast-hover-underline: var(--pico-contrast-hover);
     --pico-contrast-focus: rgba(207, 213, 226, 0.25);
     --pico-contrast-inverse: #000;
-    --pico-box-shadow: 0.0145rem 0.029rem 0.174rem rgba(7, 8.5, 12, 0.01698), 0.0335rem 0.067rem 0.402rem rgba(7, 8.5, 12, 0.024), 0.0625rem 0.125rem 0.75rem rgba(7, 8.5, 12, 0.03), 0.1125rem 0.225rem 1.35rem rgba(7, 8.5, 12, 0.036), 0.2085rem 0.417rem 2.502rem rgba(7, 8.5, 12, 0.04302), 0.5rem 1rem 6rem rgba(7, 8.5, 12, 0.06), 0 0 0 0.0625rem rgba(7, 8.5, 12, 0.015);
+    --pico-box-shadow: 0.0145rem 0.029rem 0.174rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.01698), 0.0335rem 0.067rem 0.402rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.024), 0.0625rem 0.125rem 0.75rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.03), 0.1125rem 0.225rem 1.35rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.036), 0.2085rem 0.417rem 2.502rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.04302), 0.5rem 1rem 6rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.06), 0 0 0 0.0625rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.015);
     --pico-accent-bg-color: #181c25;
-    --pico-accent-section-bg-color: rgb(26, 30.5, 40.25);
+    --pico-accent-section-bg-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
     --pico-accent-border-color: var(--pico-muted-border-color);
     --pico-accent-box-shadow: var(--pico-box-shadow);
     --pico-h1-color: #f0f1f3;
@@ -390,31 +398,31 @@ input:not([type=submit],
     --pico-mark-background-color: #014063;
     --pico-mark-color: #fff;
     --pico-ins-color: #62af9a;
-    --pico-del-color: rgb(205.5, 126, 123);
+    --pico-del-color: rgb(80.5882352941%, 49.4117647059%, 48.2352941176%);
     --pico-blockquote-border-color: var(--pico-muted-border-color);
     --pico-blockquote-footer-color: var(--pico-muted-color);
     --pico-button-box-shadow: 0 0 0 rgba(0, 0, 0, 0);
     --pico-button-hover-box-shadow: 0 0 0 rgba(0, 0, 0, 0);
     --pico-table-border-color: var(--pico-muted-border-color);
     --pico-table-row-stripped-background-color: rgba(111, 120, 135, 0.0375);
-    --pico-code-background-color: rgb(26, 30.5, 40.25);
+    --pico-code-background-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
     --pico-code-color: #8891a4;
     --pico-code-kbd-background-color: var(--pico-color);
     --pico-code-kbd-color: var(--pico-background-color);
-    --pico-form-element-background-color: rgb(28, 33, 43.5);
+    --pico-form-element-background-color: rgb(10.9803921569%, 12.9411764706%, 17.0588235294%);
     --pico-form-element-selected-background-color: #2a3140;
     --pico-form-element-border-color: #2a3140;
     --pico-form-element-color: #e0e3e7;
     --pico-form-element-placeholder-color: #8891a4;
-    --pico-form-element-active-background-color: rgb(26, 30.5, 40.25);
+    --pico-form-element-active-background-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
     --pico-form-element-active-border-color: var(--pico-primary-border);
     --pico-form-element-focus-color: var(--pico-primary-border);
     --pico-form-element-disabled-opacity: 0.5;
-    --pico-form-element-invalid-border-color: rgb(149.5, 74, 80);
-    --pico-form-element-invalid-active-border-color: rgb(183.25, 63.5, 59);
+    --pico-form-element-invalid-border-color: rgb(58.6274509804%, 29.0196078431%, 31.3725490196%);
+    --pico-form-element-invalid-active-border-color: rgb(71.862745098%, 24.9019607843%, 23.137254902%);
     --pico-form-element-invalid-focus-color: var(--pico-form-element-invalid-active-border-color);
     --pico-form-element-valid-border-color: #2a7b6f;
-    --pico-form-element-valid-active-border-color: rgb(22, 137, 105.5);
+    --pico-form-element-valid-active-border-color: rgb(8.6274509804%, 53.7254901961%, 41.3725490196%);
     --pico-form-element-valid-focus-color: var(--pico-form-element-valid-active-border-color);
     --pico-switch-background-color: #333c4e;
     --pico-switch-checked-background-color: var(--pico-primary-background);
@@ -432,19 +440,15 @@ input:not([type=submit],
     --pico-card-background-color: #181c25;
     --pico-card-border-color: var(--pico-muted-border-color);
     --pico-card-box-shadow: var(--pico-box-shadow);
-    --pico-card-sectioning-background-color: rgb(26, 30.5, 40.25);
+    --pico-card-sectioning-background-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
     --pico-loading-spinner-opacity: 0.5;
-    --pico-modal-overlay-background-color: rgba(7.5, 8.5, 10, 0.75);
+    --pico-modal-overlay-background-color: rgba(2.9411764706%, 3.3333333333%, 3.9215686275%, 0.75);
     --pico-progress-background-color: #202632;
     --pico-progress-color: var(--pico-primary-background);
     --pico-tooltip-background-color: var(--pico-contrast-inverse);
     --pico-tooltip-color: var(--pico-contrast-background);
     --pico-icon-valid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(42, 123, 111)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
     --pico-icon-invalid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(149.5, 74, 80)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='8' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'%3E%3C/line%3E%3C/svg%3E");
-    --pico-timeline-line-color: var(--pico-primary-background);
-    --pico-timeline-dot-background-color: var(--pico-primary-inverse);
-    --pico-timeline-dot-border-color: var(--pico-primary-background);
-    --pico-timeline-arrow-color: var(--pico-card-sectioning-background-color);
   }
   :root:not([data-theme]) input:is([type=submit],
   [type=button],
@@ -468,23 +472,30 @@ input:not([type=submit],
   :host(:not([data-theme])) [aria-busy=true]:not(input, select, textarea, html, form):is(button, [type=submit], [type=button], [type=reset], [role=button])::before {
     filter: brightness(100) invert(1);
   }
+  :root:not([data-theme]),
+  :host(:not([data-theme])) {
+    --pico-timeline-line-color: var(--pico-primary-background);
+    --pico-timeline-dot-background-color: var(--pico-primary-inverse);
+    --pico-timeline-dot-border-color: var(--pico-primary-background);
+    --pico-timeline-arrow-color: var(--pico-card-sectioning-background-color);
+  }
 }
 [data-theme=dark] {
   color-scheme: dark;
-  --pico-background-color: rgb(19, 22.5, 30.5);
+  --pico-background-color: rgb(7.4509803922%, 8.8235294118%, 11.9607843137%);
   --pico-color: #c2c7d0;
-  --pico-text-selection-color: rgba(178, 144, 217, 0.1875);
+  --pico-text-selection-color: rgba(0, 180, 120, 0.1875);
   --pico-muted-color: #7b8495;
   --pico-muted-border-color: #202632;
-  --pico-primary: #b290d9;
-  --pico-primary-background: #7540bf;
+  --pico-primary: #00b478;
+  --pico-primary-background: #007a50;
   --pico-primary-border: var(--pico-primary-background);
-  --pico-primary-underline: rgba(178, 144, 217, 0.5);
-  --pico-primary-hover: #c9afe4;
-  --pico-primary-hover-background: #8352c5;
+  --pico-primary-underline: rgba(0, 180, 120, 0.5);
+  --pico-primary-hover: #00cc88;
+  --pico-primary-hover-background: #00895a;
   --pico-primary-hover-border: var(--pico-primary-hover-background);
   --pico-primary-hover-underline: var(--pico-primary-hover);
-  --pico-primary-focus: rgba(178, 144, 217, 0.375);
+  --pico-primary-focus: rgba(0, 180, 120, 0.375);
   --pico-primary-inverse: #fff;
   --pico-secondary: #969eaf;
   --pico-secondary-background: #525f7a;
@@ -506,9 +517,9 @@ input:not([type=submit],
   --pico-contrast-hover-underline: var(--pico-contrast-hover);
   --pico-contrast-focus: rgba(207, 213, 226, 0.25);
   --pico-contrast-inverse: #000;
-  --pico-box-shadow: 0.0145rem 0.029rem 0.174rem rgba(7, 8.5, 12, 0.01698), 0.0335rem 0.067rem 0.402rem rgba(7, 8.5, 12, 0.024), 0.0625rem 0.125rem 0.75rem rgba(7, 8.5, 12, 0.03), 0.1125rem 0.225rem 1.35rem rgba(7, 8.5, 12, 0.036), 0.2085rem 0.417rem 2.502rem rgba(7, 8.5, 12, 0.04302), 0.5rem 1rem 6rem rgba(7, 8.5, 12, 0.06), 0 0 0 0.0625rem rgba(7, 8.5, 12, 0.015);
+  --pico-box-shadow: 0.0145rem 0.029rem 0.174rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.01698), 0.0335rem 0.067rem 0.402rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.024), 0.0625rem 0.125rem 0.75rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.03), 0.1125rem 0.225rem 1.35rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.036), 0.2085rem 0.417rem 2.502rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.04302), 0.5rem 1rem 6rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.06), 0 0 0 0.0625rem rgba(2.7450980392%, 3.3333333333%, 4.7058823529%, 0.015);
   --pico-accent-bg-color: #181c25;
-  --pico-accent-section-bg-color: rgb(26, 30.5, 40.25);
+  --pico-accent-section-bg-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
   --pico-accent-border-color: var(--pico-muted-border-color);
   --pico-accent-box-shadow: var(--pico-box-shadow);
   --pico-h1-color: #f0f1f3;
@@ -520,31 +531,31 @@ input:not([type=submit],
   --pico-mark-background-color: #014063;
   --pico-mark-color: #fff;
   --pico-ins-color: #62af9a;
-  --pico-del-color: rgb(205.5, 126, 123);
+  --pico-del-color: rgb(80.5882352941%, 49.4117647059%, 48.2352941176%);
   --pico-blockquote-border-color: var(--pico-muted-border-color);
   --pico-blockquote-footer-color: var(--pico-muted-color);
   --pico-button-box-shadow: 0 0 0 rgba(0, 0, 0, 0);
   --pico-button-hover-box-shadow: 0 0 0 rgba(0, 0, 0, 0);
   --pico-table-border-color: var(--pico-muted-border-color);
   --pico-table-row-stripped-background-color: rgba(111, 120, 135, 0.0375);
-  --pico-code-background-color: rgb(26, 30.5, 40.25);
+  --pico-code-background-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
   --pico-code-color: #8891a4;
   --pico-code-kbd-background-color: var(--pico-color);
   --pico-code-kbd-color: var(--pico-background-color);
-  --pico-form-element-background-color: rgb(28, 33, 43.5);
+  --pico-form-element-background-color: rgb(10.9803921569%, 12.9411764706%, 17.0588235294%);
   --pico-form-element-selected-background-color: #2a3140;
   --pico-form-element-border-color: #2a3140;
   --pico-form-element-color: #e0e3e7;
   --pico-form-element-placeholder-color: #8891a4;
-  --pico-form-element-active-background-color: rgb(26, 30.5, 40.25);
+  --pico-form-element-active-background-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
   --pico-form-element-active-border-color: var(--pico-primary-border);
   --pico-form-element-focus-color: var(--pico-primary-border);
   --pico-form-element-disabled-opacity: 0.5;
-  --pico-form-element-invalid-border-color: rgb(149.5, 74, 80);
-  --pico-form-element-invalid-active-border-color: rgb(183.25, 63.5, 59);
+  --pico-form-element-invalid-border-color: rgb(58.6274509804%, 29.0196078431%, 31.3725490196%);
+  --pico-form-element-invalid-active-border-color: rgb(71.862745098%, 24.9019607843%, 23.137254902%);
   --pico-form-element-invalid-focus-color: var(--pico-form-element-invalid-active-border-color);
   --pico-form-element-valid-border-color: #2a7b6f;
-  --pico-form-element-valid-active-border-color: rgb(22, 137, 105.5);
+  --pico-form-element-valid-active-border-color: rgb(8.6274509804%, 53.7254901961%, 41.3725490196%);
   --pico-form-element-valid-focus-color: var(--pico-form-element-valid-active-border-color);
   --pico-switch-background-color: #333c4e;
   --pico-switch-checked-background-color: var(--pico-primary-background);
@@ -562,19 +573,15 @@ input:not([type=submit],
   --pico-card-background-color: #181c25;
   --pico-card-border-color: var(--pico-muted-border-color);
   --pico-card-box-shadow: var(--pico-box-shadow);
-  --pico-card-sectioning-background-color: rgb(26, 30.5, 40.25);
+  --pico-card-sectioning-background-color: rgb(10.1960784314%, 11.9607843137%, 15.7843137255%);
   --pico-loading-spinner-opacity: 0.5;
-  --pico-modal-overlay-background-color: rgba(7.5, 8.5, 10, 0.75);
+  --pico-modal-overlay-background-color: rgba(2.9411764706%, 3.3333333333%, 3.9215686275%, 0.75);
   --pico-progress-background-color: #202632;
   --pico-progress-color: var(--pico-primary-background);
   --pico-tooltip-background-color: var(--pico-contrast-inverse);
   --pico-tooltip-color: var(--pico-contrast-background);
   --pico-icon-valid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(42, 123, 111)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
   --pico-icon-invalid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='rgb(149.5, 74, 80)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='8' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'%3E%3C/line%3E%3C/svg%3E");
-  --pico-timeline-line-color: var(--pico-primary-background);
-  --pico-timeline-dot-background-color: var(--pico-primary-inverse);
-  --pico-timeline-dot-border-color: var(--pico-primary-background);
-  --pico-timeline-arrow-color: var(--pico-card-sectioning-background-color);
 }
 [data-theme=dark] input:is([type=submit],
 [type=button],
@@ -589,6 +596,12 @@ input:not([type=submit],
 }
 [data-theme=dark] [aria-busy=true]:not(input, select, textarea, html, form):is(button, [type=submit], [type=button], [type=reset], [role=button])::before {
   filter: brightness(100) invert(1);
+}
+[data-theme=dark] {
+  --pico-timeline-line-color: var(--pico-primary-background);
+  --pico-timeline-dot-background-color: var(--pico-primary-inverse);
+  --pico-timeline-dot-border-color: var(--pico-primary-background);
+  --pico-timeline-arrow-color: var(--pico-card-sectioning-background-color);
 }
 
 progress,
@@ -619,7 +632,6 @@ progress,
 :where(:host) {
   -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
-  -moz-text-size-adjust: 100%;
   text-size-adjust: 100%;
   background-color: var(--pico-background-color);
   color: var(--pico-color);
@@ -630,8 +642,6 @@ progress,
   text-underline-offset: var(--pico-text-underline-offset);
   text-rendering: optimizeLegibility;
   overflow-wrap: break-word;
-  -moz-tab-size: 2;
-  -o-tab-size: 2;
   tab-size: 2;
 }
 
@@ -853,10 +863,6 @@ del {
   color: var(--pico-del-color);
 }
 
-::-moz-selection {
-  background-color: var(--pico-text-selection-color);
-}
-
 ::selection {
   background-color: var(--pico-text-selection-color);
 }
@@ -872,13 +878,10 @@ del {
   outline: none;
   background-color: var(--pico-background-color);
   color: var(--pico-color);
-  -webkit-text-decoration: var(--pico-text-decoration);
   text-decoration: var(--pico-text-decoration);
   text-decoration-color: var(--pico-underline);
   text-underline-offset: 0.125em;
-  transition: background-color var(--pico-transition), color var(--pico-transition), box-shadow var(--pico-transition), -webkit-text-decoration var(--pico-transition);
   transition: background-color var(--pico-transition), color var(--pico-transition), text-decoration var(--pico-transition), box-shadow var(--pico-transition);
-  transition: background-color var(--pico-transition), color var(--pico-transition), text-decoration var(--pico-transition), box-shadow var(--pico-transition), -webkit-text-decoration var(--pico-transition);
 }
 :where(a:not([role=button])):is([aria-current]:not([aria-current=false]), :hover, :active, :focus),
 [role=link]:is([aria-current]:not([aria-current=false]), :hover, :active, :focus) {
@@ -935,8 +938,6 @@ button,
   text-align: center;
   text-decoration: none;
   cursor: pointer;
-  -webkit-user-select: none;
-  -moz-user-select: none;
   user-select: none;
   transition: background-color var(--pico-transition), border-color var(--pico-transition), color var(--pico-transition), box-shadow var(--pico-transition);
 }
@@ -1296,8 +1297,6 @@ select,
 textarea,
 [role=group] > label,
 [role=group] > legend {
-  -webkit-appearance: none;
-  -moz-appearance: none;
   appearance: none;
   padding: var(--pico-form-element-spacing-vertical) var(--pico-form-element-spacing-horizontal);
 }
@@ -1494,7 +1493,6 @@ label > :where(input, select, textarea) {
  * Checkboxes, Radios and Switches
  */
 label:has([type=checkbox], [type=radio]) {
-  width: -moz-fit-content;
   width: fit-content;
   cursor: pointer;
 }
@@ -1745,7 +1743,6 @@ input:not([type=checkbox], [type=radio], [type=range], [type=file])[type=time] {
   height: 0.375rem;
   border-radius: var(--pico-border-radius);
   background-color: var(--pico-range-border-color);
-  -webkit-transition: background-color var(--pico-transition), box-shadow var(--pico-transition);
   transition: background-color var(--pico-transition), box-shadow var(--pico-transition);
 }
 [type=range]::-moz-range-track {
@@ -1753,7 +1750,6 @@ input:not([type=checkbox], [type=radio], [type=range], [type=file])[type=time] {
   height: 0.375rem;
   border-radius: var(--pico-border-radius);
   background-color: var(--pico-range-border-color);
-  -moz-transition: background-color var(--pico-transition), box-shadow var(--pico-transition);
   transition: background-color var(--pico-transition), box-shadow var(--pico-transition);
 }
 [type=range]::-ms-track {
@@ -1761,7 +1757,6 @@ input:not([type=checkbox], [type=radio], [type=range], [type=file])[type=time] {
   height: 0.375rem;
   border-radius: var(--pico-border-radius);
   background-color: var(--pico-range-border-color);
-  -ms-transition: background-color var(--pico-transition), box-shadow var(--pico-transition);
   transition: background-color var(--pico-transition), box-shadow var(--pico-transition);
 }
 [type=range]::-webkit-slider-thumb {
@@ -1773,7 +1768,6 @@ input:not([type=checkbox], [type=radio], [type=range], [type=file])[type=time] {
   border-radius: 50%;
   background-color: var(--pico-range-thumb-color);
   cursor: pointer;
-  -webkit-transition: background-color var(--pico-transition), transform var(--pico-transition);
   transition: background-color var(--pico-transition), transform var(--pico-transition);
 }
 [type=range]::-moz-range-thumb {
@@ -1785,7 +1779,6 @@ input:not([type=checkbox], [type=radio], [type=range], [type=file])[type=time] {
   border-radius: 50%;
   background-color: var(--pico-range-thumb-color);
   cursor: pointer;
-  -moz-transition: background-color var(--pico-transition), transform var(--pico-transition);
   transition: background-color var(--pico-transition), transform var(--pico-transition);
 }
 [type=range]::-ms-thumb {
@@ -1797,7 +1790,6 @@ input:not([type=checkbox], [type=radio], [type=range], [type=file])[type=time] {
   border-radius: 50%;
   background-color: var(--pico-range-thumb-color);
   cursor: pointer;
-  -ms-transition: background-color var(--pico-transition), transform var(--pico-transition);
   transition: background-color var(--pico-transition), transform var(--pico-transition);
 }
 [type=range]:active, [type=range]:focus-within {
@@ -1842,15 +1834,6 @@ input:not([type=checkbox], [type=radio], [type=range], [type=file])[type=search]
   background-position: center right 1.125rem, center left 0.75rem;
 }
 
-form:not([novalidate]) {
-  /* File list when selected from the file input */
-}
-form:not([novalidate]) input:user-valid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]), form:not([novalidate]) input:user-invalid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) {
-  padding-right: calc(1.5em + 0.75rem);
-  background-position: right calc(0.375em + 0.1875rem) center;
-  background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
-  background-repeat: no-repeat;
-}
 form:not([novalidate]) input:user-valid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]),
 form:not([novalidate]) input:user-invalid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) {
   padding-right: calc(1.5em + 0.75rem);
@@ -1871,12 +1854,6 @@ form:not([novalidate]) select:user-invalid:not([multiple], [size]) {
 form:not([novalidate]) select:user-valid:not([multiple], [size]) {
   background-image: var(--pico-icon-chevron), var(--pico-icon-valid);
 }
-form:not([novalidate]) textarea:user-valid:not(:-moz-placeholder-shown), form:not([novalidate]) textarea:user-invalid:not(:-moz-placeholder-shown) {
-  padding-right: calc(1.5em + 0.75rem);
-  background-position: top calc(0.375em + 0.1875rem) right calc(0.375em + 0.1875rem);
-  background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
-  background-repeat: no-repeat;
-}
 form:not([novalidate]) textarea:user-valid:not(:placeholder-shown),
 form:not([novalidate]) textarea:user-invalid:not(:placeholder-shown) {
   padding-right: calc(1.5em + 0.75rem);
@@ -1884,36 +1861,22 @@ form:not([novalidate]) textarea:user-invalid:not(:placeholder-shown) {
   background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
   background-repeat: no-repeat;
 }
-form:not([novalidate]) input:user-invalid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]), form:not([novalidate]) textarea:user-invalid:not(:-moz-placeholder-shown) {
-  border-color: var(--pico-form-element-invalid-border-color);
-  background-image: var(--pico-icon-invalid);
-}
 form:not([novalidate]) input:user-invalid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]),
 form:not([novalidate]) select:user-invalid:not([multiple], [size]),
 form:not([novalidate]) textarea:user-invalid:not(:placeholder-shown) {
   border-color: var(--pico-form-element-invalid-border-color);
   background-image: var(--pico-icon-invalid);
 }
-form:not([novalidate]) input:user-invalid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]):focus, form:not([novalidate]) textarea:user-invalid:not(:-moz-placeholder-shown):focus {
-  border-color: var(--pico-form-element-invalid-active-border-color);
-}
 form:not([novalidate]) input:user-invalid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]):focus,
 form:not([novalidate]) select:user-invalid:not([multiple], [size]):focus,
 form:not([novalidate]) textarea:user-invalid:not(:placeholder-shown):focus {
   border-color: var(--pico-form-element-invalid-active-border-color);
-}
-form:not([novalidate]) input:user-valid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]), form:not([novalidate]) textarea:user-valid:not(:-moz-placeholder-shown) {
-  border-color: var(--pico-form-element-valid-border-color);
-  background-image: var(--pico-icon-valid);
 }
 form:not([novalidate]) input:user-valid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]),
 form:not([novalidate]) select:user-valid:not([multiple], [size]),
 form:not([novalidate]) textarea:user-valid:not(:placeholder-shown) {
   border-color: var(--pico-form-element-valid-border-color);
   background-image: var(--pico-icon-valid);
-}
-form:not([novalidate]) input:user-valid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]):focus, form:not([novalidate]) textarea:user-valid:not(:-moz-placeholder-shown):focus {
-  border-color: var(--pico-form-element-valid-active-border-color);
 }
 form:not([novalidate]) input:user-valid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]):focus,
 form:not([novalidate]) select:user-valid:not([multiple], [size]):focus,
@@ -1923,19 +1886,11 @@ form:not([novalidate]) textarea:user-valid:not(:placeholder-shown):focus {
 form:not([novalidate]) input:required:user-invalid:is([type=checkbox]) {
   border-color: var(--pico-form-element-invalid-border-color);
 }
-form:not([novalidate]) input:user-valid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) + small[data-valid]::after, form:not([novalidate]) textarea:user-valid:not(:-moz-placeholder-shown) + small[data-valid]::after {
-  content: attr(data-valid);
-  color: var(--pico-form-element-valid-border-color);
-}
 form:not([novalidate]) input:user-valid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) + small[data-valid]::after,
 form:not([novalidate]) select:user-valid:not([multiple], [size]) + small[data-valid]::after,
 form:not([novalidate]) textarea:user-valid:not(:placeholder-shown) + small[data-valid]::after {
   content: attr(data-valid);
   color: var(--pico-form-element-valid-border-color);
-}
-form:not([novalidate]) textarea:user-invalid:not(:-moz-placeholder-shown) + small[data-invalid]::after, form:not([novalidate]) input:user-invalid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) + [data-invalid]::after {
-  content: attr(data-invalid);
-  color: var(--pico-form-element-invalid-border-color);
 }
 form:not([novalidate]) textarea:user-invalid:not(:placeholder-shown) + small[data-invalid]::after,
 form:not([novalidate]) select:user-invalid:not([multiple], [size]) + small[data-invalid]::after,
@@ -1943,9 +1898,6 @@ form:not([novalidate]) input:user-invalid:not(:placeholder-shown, [type=button],
 form:not([novalidate]) input[type=file]:user-invalid + ul + [data-invalid]::after {
   content: attr(data-invalid);
   color: var(--pico-form-element-invalid-border-color);
-}
-form:not([novalidate]) input:user-valid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) + [data-valid]::after, form:not([novalidate]) input:user-invalid:not(:-moz-placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) + [data-invalid]::after, form:not([novalidate]) textarea:user-valid:not(:-moz-placeholder-shown) + [data-valid]::after {
-  display: block;
 }
 form:not([novalidate]) input:user-valid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) + [data-valid]::after,
 form:not([novalidate]) input:user-invalid:not(:placeholder-shown, [type=button], [type=reset], [type=image], [type=submit], [type=checkbox], [type=radio]) + [data-invalid]::after,
@@ -1961,6 +1913,9 @@ form:not([novalidate]) input[type=file]:user-invalid + ul + [data-invalid]::afte
 form:not([novalidate]) input[type=file]:user-invalid::file-selector-button {
   border-color: var(--pico-form-element-invalid-border-color);
   background-color: var(--pico-form-element-invalid-border-color);
+}
+form:not([novalidate]) {
+  /* File list when selected from the file input */
 }
 form:not([novalidate]) .file-list {
   padding-left: 0;
@@ -2003,18 +1958,10 @@ section[role=form] {
   position: relative;
   margin-bottom: 0;
 }
-section[role=form] > input::-moz-placeholder, section[role=form] > textarea::-moz-placeholder {
-  color: rgba(0, 0, 0, 0);
-  -moz-transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1);
-  transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1);
-}
 section[role=form] > input::placeholder,
 section[role=form] > textarea::placeholder {
   color: rgba(0, 0, 0, 0);
   transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-section[role=form] > input:focus::-moz-placeholder, section[role=form] > textarea:focus::-moz-placeholder {
-  color: var(--pico-form-element-placeholder-color);
 }
 section[role=form] > input:focus::placeholder,
 section[role=form] > textarea:focus::placeholder {
@@ -2032,16 +1979,6 @@ section[role=form] > select + label {
   cursor: text;
   transition: 0.3s ease;
 }
-section[role=form] > input:not(:-moz-placeholder-shown) + label, section[role=form] > textarea:not(:-moz-placeholder-shown) + label {
-  top: 0;
-  padding: calc(var(--pico-spacing) * 0.15) calc(var(--pico-spacing) * 0.5);
-  transform: translateY(-50%) scale(0.8);
-  color: var(--pico-form-element-active-border-color);
-  font-size: var(--pico-font-size);
-  line-height: 1.15;
-  -moz-transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
-  transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
-}
 section[role=form] > input:not(:placeholder-shown) + label,
 section[role=form] > input:focus + label,
 section[role=form] > textarea:not(:placeholder-shown) + label,
@@ -2056,15 +1993,9 @@ section[role=form] > select:has(option:checked:not([disabled])) + label {
   line-height: 1.15;
   transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
 }
-section[role=form] > input:user-invalid:not(:-moz-placeholder-shown) + label, section[role=form] > textarea:user-invalid:not(:-moz-placeholder-shown) + label {
-  color: var(--pico-form-element-invalid-border-color);
-}
 section[role=form] > input:user-invalid:not(:placeholder-shown) + label,
 section[role=form] > textarea:user-invalid:not(:placeholder-shown) + label {
   color: var(--pico-form-element-invalid-border-color);
-}
-section[role=form] > input:user-valid:not(:-moz-placeholder-shown) + label, section[role=form] > textarea:user-valid:not(:-moz-placeholder-shown) + label {
-  color: var(--pico-form-element-valid-border-color);
 }
 section[role=form] > input:user-valid:not(:placeholder-shown) + label,
 section[role=form] > textarea:user-valid:not(:placeholder-shown) + label {
@@ -2286,7 +2217,6 @@ article > form > footer ol,
 [role=article] > form > footer ul,
 [role=article] > form > footer ol {
   margin-bottom: 0px;
-  /* Also remove if next input after button is a hidden input */
 }
 article:not(:has(> form:first-child)) > footer [type=submit]:last-child,
 article:not(:has(> form:first-child)) > footer [type=reset]:last-child,
@@ -2321,6 +2251,40 @@ article > form > footer ol:last-child,
 [role=article] > form > footer ul:last-child,
 [role=article] > form > footer ol:last-child {
   margin-bottom: 0px;
+}
+article:not(:has(> form:first-child)) > footer [type=submit],
+article:not(:has(> form:first-child)) > footer [type=reset],
+article:not(:has(> form:first-child)) > footer [type=button],
+article:not(:has(> form:first-child)) > footer [role=group],
+article:not(:has(> form:first-child)) > footer p,
+article:not(:has(> form:first-child)) > footer nav,
+article:not(:has(> form:first-child)) > footer ul,
+article:not(:has(> form:first-child)) > footer ol,
+[role=article]:not(:has(> form:first-child)) > footer [type=submit],
+[role=article]:not(:has(> form:first-child)) > footer [type=reset],
+[role=article]:not(:has(> form:first-child)) > footer [type=button],
+[role=article]:not(:has(> form:first-child)) > footer [role=group],
+[role=article]:not(:has(> form:first-child)) > footer p,
+[role=article]:not(:has(> form:first-child)) > footer nav,
+[role=article]:not(:has(> form:first-child)) > footer ul,
+[role=article]:not(:has(> form:first-child)) > footer ol,
+article > form > footer [type=submit],
+article > form > footer [type=reset],
+article > form > footer [type=button],
+article > form > footer [role=group],
+article > form > footer p,
+article > form > footer nav,
+article > form > footer ul,
+article > form > footer ol,
+[role=article] > form > footer [type=submit],
+[role=article] > form > footer [type=reset],
+[role=article] > form > footer [type=button],
+[role=article] > form > footer [role=group],
+[role=article] > form > footer p,
+[role=article] > form > footer nav,
+[role=article] > form > footer ul,
+[role=article] > form > footer ol {
+  /* Also remove if next input after button is a hidden input */
 }
 article:not(:has(> form:first-child)) > footer [type=submit]:has(+ [type=hidden]),
 article:not(:has(> form:first-child)) > footer [type=reset]:has(+ [type=hidden]),
@@ -2727,7 +2691,7 @@ dialog:not(.modal-fs, .modal-xlg, .modal-lg, .modal-md, .modal-sm) > article > f
   }
 }
 
-dialog {
+dialog:modal {
   display: grid;
   z-index: 999;
   position: fixed;
@@ -2743,42 +2707,41 @@ dialog {
   min-height: 100%;
   padding: var(--pico-spacing);
   border: 0;
-  -webkit-backdrop-filter: var(--pico-modal-overlay-backdrop-filter);
   backdrop-filter: var(--pico-modal-overlay-backdrop-filter);
   background-color: var(--pico-modal-overlay-background-color);
   color: var(--pico-color);
   transform: scale(1);
   transition: transform var(--pico-transition);
 }
-dialog > article:not(:has(> form:first-child)) > header > *,
-dialog > article > form:first-child > header > * {
+dialog:modal > article:not(:has(> form:first-child)) > header > *,
+dialog:modal > article > form:first-child > header > * {
   margin-bottom: 0;
 }
-dialog > article:not(:has(> form:first-child)) > header :is(a, button)[rel=prev],
-dialog > article > form:first-child > header :is(a, button)[rel=prev] {
+dialog:modal > article:not(:has(> form:first-child)) > header :is(a, button)[rel=prev],
+dialog:modal > article > form:first-child > header :is(a, button)[rel=prev] {
   margin: 0;
   margin-left: var(--pico-spacing);
   padding: 0;
   float: right;
 }
-dialog > article:not(:has(> form:first-child)) > footer,
-dialog > article > form:first-child > footer {
+dialog:modal > article:not(:has(> form:first-child)) > footer,
+dialog:modal > article > form:first-child > footer {
   text-align: right;
 }
-dialog > article:not(:has(> form:first-child)) > footer button,
-dialog > article:not(:has(> form:first-child)) > footer [role=button],
-dialog > article > form:first-child > footer button,
-dialog > article > form:first-child > footer [role=button] {
+dialog:modal > article:not(:has(> form:first-child)) > footer button,
+dialog:modal > article:not(:has(> form:first-child)) > footer [role=button],
+dialog:modal > article > form:first-child > footer button,
+dialog:modal > article > form:first-child > footer [role=button] {
   margin-bottom: 0;
 }
-dialog > article:not(:has(> form:first-child)) > footer button:not(:first-of-type),
-dialog > article:not(:has(> form:first-child)) > footer [role=button]:not(:first-of-type),
-dialog > article > form:first-child > footer button:not(:first-of-type),
-dialog > article > form:first-child > footer [role=button]:not(:first-of-type) {
+dialog:modal > article:not(:has(> form:first-child)) > footer button:not(:first-of-type),
+dialog:modal > article:not(:has(> form:first-child)) > footer [role=button]:not(:first-of-type),
+dialog:modal > article > form:first-child > footer button:not(:first-of-type),
+dialog:modal > article > form:first-child > footer [role=button]:not(:first-of-type) {
   margin-left: calc(var(--pico-spacing) * 0.5);
 }
-dialog > article:not(:has(> form:first-child)) :is(a, button)[rel=prev],
-dialog > article > form:first-child :is(a, button)[rel=prev] {
+dialog:modal > article:not(:has(> form:first-child)) :is(a, button)[rel=prev],
+dialog:modal > article > form:first-child :is(a, button)[rel=prev] {
   display: block;
   width: 1rem;
   height: 1rem;
@@ -2794,15 +2757,15 @@ dialog > article > form:first-child :is(a, button)[rel=prev] {
   opacity: 0.5;
   transition: opacity var(--pico-transition);
 }
-dialog > article:not(:has(> form:first-child)) :is(a, button)[rel=prev]:is([aria-current]:not([aria-current=false]), :hover, :active, :focus),
-dialog > article > form:first-child :is(a, button)[rel=prev]:is([aria-current]:not([aria-current=false]), :hover, :active, :focus) {
+dialog:modal > article:not(:has(> form:first-child)) :is(a, button)[rel=prev]:is([aria-current]:not([aria-current=false]), :hover, :active, :focus),
+dialog:modal > article > form:first-child :is(a, button)[rel=prev]:is([aria-current]:not([aria-current=false]), :hover, :active, :focus) {
   opacity: 1;
 }
-dialog:not([open]), dialog[open=false] {
+dialog:modal:not([open]), dialog:modal[open=false] {
   visibility: hidden;
   opacity: 0;
 }
-dialog:not([open]) article, dialog[open=false] article {
+dialog:modal:not([open]) article, dialog:modal[open=false] article {
   transform: scale(0.7);
 }
 
@@ -2931,15 +2894,11 @@ nav[role=navigation][data-position=start] {
 }
 nav[role=navigation] > input[type=checkbox] {
   display: none;
-  -webkit-user-select: none;
-  -moz-user-select: none;
   user-select: none;
 }
 nav[role=navigation] > label {
   display: none;
   cursor: pointer;
-  -webkit-user-select: none;
-  -moz-user-select: none;
   user-select: none;
 }
 nav[role=navigation] > ul > li > [role=search],
@@ -3230,7 +3189,6 @@ progress::-webkit-progress-bar {
 }
 progress[value]::-webkit-progress-value {
   background-color: var(--pico-progress-color);
-  -webkit-transition: inline-size var(--pico-transition);
   transition: inline-size var(--pico-transition);
 }
 progress::-moz-progress-bar {
@@ -3280,7 +3238,6 @@ progress::-moz-progress-bar {
   position: absolute;
   bottom: 100%;
   left: 50%;
-  width: -moz-max-content;
   width: max-content;
   max-width: 250px;
   padding: 0.25rem 0.5rem;
@@ -3490,7 +3447,6 @@ progress::-moz-progress-bar {
   margin: auto auto;
 }
 [popover]::backdrop {
-  -webkit-backdrop-filter: blur(3px);
   backdrop-filter: blur(3px);
   background: rgba(0, 0, 0, 0.7);
 }
